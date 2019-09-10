@@ -16,4 +16,4 @@ Welcome to the project wiki of the robot group!
 [Zacharias Tyllström](https://github.com/D7039E-E7032E/Project-Report/wiki/Zacharias-Tyllstr%C3%B6m)
 
 # [The project](https://github.com/D7039E-E7032E/Project-Report/wiki/The-project)
-
+[Pathfinding](https://github.com/D7039E-E7032E/Project-Report/wiki/Pathfinding)
