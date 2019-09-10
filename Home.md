@@ -1,8 +1,8 @@
 Welcome to the project wiki of the robot group!
 
 # [The group](https://github.com/D7039E-E7032E/Project-Report/wiki/The-group)
-## [Scott Fredriksson](https://github.com/D7039E-E7032E/Project-Report/wiki/Scott-Fredriksson)
-## [Carl Frisenstam](https://github.com/D7039E-E7032E/Project-Report/wiki/Carl-Frisenstam)
+### [Scott Fredriksson](https://github.com/D7039E-E7032E/Project-Report/wiki/Scott-Fredriksson)
+### [Carl Frisenstam](https://github.com/D7039E-E7032E/Project-Report/wiki/Carl-Frisenstam)
 ## [William Lindell](https://github.com/D7039E-E7032E/Project-Report/wiki/William-Lindell)
 ## [Ridge Pettersson](https://github.com/D7039E-E7032E/Project-Report/wiki/Ridge-Pettersson)
 ## [Oscar Rimsby](https://github.com/D7039E-E7032E/Project-Report/wiki/Oscar-Rimsby)
