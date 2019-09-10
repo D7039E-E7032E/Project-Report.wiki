@@ -1,0 +1,1 @@
+Time reports are done in [Clockify](https://clockify.me). Each Sunday the weeky report will be uploaded below
