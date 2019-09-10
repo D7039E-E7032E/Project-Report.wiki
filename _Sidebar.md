@@ -1,4 +1,4 @@
 Home
 
 * The Group
-* * Anton Tiberg
+ * Anton Tiberg
