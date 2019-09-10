@@ -1,2 +1,0 @@
-People
-Zacharias Tyllström
