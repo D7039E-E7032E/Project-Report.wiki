@@ -9,4 +9,7 @@ Home
   * [Anton Tiberg](https://github.com/D7039E-E7032E/Project-Report/wiki/Anton-Tiberg)
   * [Zacharias Tyllström](https://github.com/D7039E-E7032E/Project-Report/wiki/Zacharias-Tyllström)
 * [The Project](https://github.com/D7039E-E7032E/Project-Report/wiki/The-project)
+  * [Pathfinding](https://github.com/D7039E-E7032E/Project-Report/wiki/Pathfinding)
+  * [Computer vision](https://github.com/D7039E-E7032E/Project-Report/wiki/Computer-vision)
+  * [Data processing](https://github.com/D7039E-E7032E/Project-Report/wiki/Data-processing)
 * [Time Reports](https://github.com/D7039E-E7032E/Project-Report/wiki/Time-reporting-with-wakaTime)
