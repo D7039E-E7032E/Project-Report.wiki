@@ -17,3 +17,7 @@ Welcome to the project wiki of the robot group!
 
 # [The project](https://github.com/D7039E-E7032E/Project-Report/wiki/The-project)
 [Pathfinding](https://github.com/D7039E-E7032E/Project-Report/wiki/Pathfinding)
+
+[Computer vision](https://github.com/D7039E-E7032E/Project-Report/wiki/Computer-vision)
+
+[Data processing](https://github.com/D7039E-E7032E/Project-Report/wiki/Data-processing)
