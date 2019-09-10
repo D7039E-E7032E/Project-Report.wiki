@@ -1,7 +1,5 @@
-Template for bio.
+My name is Carl Frisenstam. Four years ago I left Gothenburg to pursue further studies at Luleå University of Technology. I did an undergrad in computer science and developed an interest in robotics and embedded systems. This interest led me to the industrial computer systems programme which I am currently working towards.
 
-  -  Picture
-  -  Your background D? E? etc
-  -  Your role in the project / responsibilities
-  -  Personal interests / hobby
+My role in this project is to work with the lidar to first of all get it working as we like it. When we have finished up that part and can generate a topographical map that we are happy with i expect to continue development on a communcation system between other robots or a central station. As it stand now I will mainly work with Anton Tiberg in the computer vision project group.
 
+On my freetime I enjoy reading and writing. I practised orienteering for 11 years before I moved to Luleå but haven't really been able to keep that up sadly. I enjoy long walks in nature thankfully Luleå is a great place to have that hoby.
