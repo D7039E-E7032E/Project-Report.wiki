@@ -1,13 +1,13 @@
 Welcome to the project wiki of the robot group!
 
 # [The group](https://github.com/D7039E-E7032E/Project-Report/wiki/The-group)
-### [Scott Fredriksson](https://github.com/D7039E-E7032E/Project-Report/wiki/Scott-Fredriksson)
-### [Carl Frisenstam](https://github.com/D7039E-E7032E/Project-Report/wiki/Carl-Frisenstam)
-## [William Lindell](https://github.com/D7039E-E7032E/Project-Report/wiki/William-Lindell)
-## [Ridge Pettersson](https://github.com/D7039E-E7032E/Project-Report/wiki/Ridge-Pettersson)
-## [Oscar Rimsby](https://github.com/D7039E-E7032E/Project-Report/wiki/Oscar-Rimsby)
-## [Anton Tiberg](https://github.com/D7039E-E7032E/Project-Report/wiki/Anton-Tiberg)
-## [Zacharias Tyllström](https://github.com/D7039E-E7032E/Project-Report/wiki/Zacharias-Tyllstr%C3%B6m)
+[Scott Fredriksson](https://github.com/D7039E-E7032E/Project-Report/wiki/Scott-Fredriksson)
+[Carl Frisenstam](https://github.com/D7039E-E7032E/Project-Report/wiki/Carl-Frisenstam)
+[William Lindell](https://github.com/D7039E-E7032E/Project-Report/wiki/William-Lindell)
+[Ridge Pettersson](https://github.com/D7039E-E7032E/Project-Report/wiki/Ridge-Pettersson)
+[Oscar Rimsby](https://github.com/D7039E-E7032E/Project-Report/wiki/Oscar-Rimsby)
+[Anton Tiberg](https://github.com/D7039E-E7032E/Project-Report/wiki/Anton-Tiberg)
+[Zacharias Tyllström](https://github.com/D7039E-E7032E/Project-Report/wiki/Zacharias-Tyllstr%C3%B6m)
 
 # [The project](https://github.com/D7039E-E7032E/Project-Report/wiki/The-project)
 
