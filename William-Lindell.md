@@ -6,5 +6,5 @@
   -  Interest in E-sports, Machine-Learning, overall new technology. Would like to spend summers playing Golf or at the Gym.
 
 Questions?
-E-mail: linwil-5@student.ltu.se
+Email: linwil-5@student.ltu.se
 
