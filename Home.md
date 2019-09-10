@@ -21,3 +21,5 @@ Welcome to the project wiki of the robot group!
 [Computer vision](https://github.com/D7039E-E7032E/Project-Report/wiki/Computer-vision)
 
 [Data processing](https://github.com/D7039E-E7032E/Project-Report/wiki/Data-processing)
+
+# [Time reports](https://github.com/D7039E-E7032E/Project-Report/wiki/Time-reporting-with-wakaTime)
