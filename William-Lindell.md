@@ -1,7 +1,7 @@
-Template for bio.
+
 
   -  Picture
-  -  Your background D? E? etc
+  -  Computer Scientist at Luleå Tekniska Universitet 
   -  Your role in the project / responsibilities
   -  Personal interests / hobby
 
