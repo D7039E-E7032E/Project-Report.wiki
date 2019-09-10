@@ -1,1 +1,7 @@
-This page will contain a short introduction of each party member, pictures included idealy.
+Template for bio. 
+
+ - Name
+ - Picture
+ - Your background D? E? etc
+ - Your role in the project / responsibilities
+ - Personal intrests / hobby
