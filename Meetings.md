@@ -1,1 +1,19 @@
-[12/9-19](https://github.com/D7039E-E7032E/Project-Report/wiki/19-09-12)
+Time 
+13:00 - 14:00
+
+**Attendant**
+Anton
+William
+Ridge
+Scott
+Zacharias
+Oscar
+
+**Absent**
+Carl (Lab supervisor)
+
+Discussed
+Discussion about some uncertainties of the gantt schedule.
+Discussion about system specification
+
+For next meeting
