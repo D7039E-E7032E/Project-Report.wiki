@@ -23,4 +23,4 @@ Welcome to the project wiki of the robot group!
 [Data processing](https://github.com/D7039E-E7032E/Project-Report/wiki/Data-processing)
 
 # Project Planning
-[Meeting protocols](https://github.com/D7039E-E7032E/Project-Report/wiki/meetings)
+[Meeting protocols](https://github.com/D7039E-E7032E/Project-Report/wiki/Meeting-protocols)
