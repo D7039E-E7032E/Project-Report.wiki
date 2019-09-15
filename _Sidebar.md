@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/D7039E-E7032E/Project-Report/wiki)
 
 * [The Group](https://github.com/D7039E-E7032E/Project-Report/wiki/The-group) 
   * [Scott Fredriksson](https://github.com/D7039E-E7032E/Project-Report/wiki/Scott-Fredriksson)
