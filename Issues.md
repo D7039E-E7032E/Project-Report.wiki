@@ -1,0 +1,1 @@
+This project uses issue templates for common issues. If your issue falls under any of our defined areas, please use the template to make us able to handle your issue smoothly.
