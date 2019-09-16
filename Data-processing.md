@@ -2,5 +2,5 @@ Wiki page for data processing development. Document here continuously during the
 
 Potential problems
 
-Bad measurements in either the sensors or motion reading (encoder) leading to faulty mapping representations. 
+Bad measurements in either the sensors or motion reading (encoder) leading to faulty and uncertain mapping representations. 
  
