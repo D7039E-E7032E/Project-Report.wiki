@@ -15,5 +15,5 @@
 * Project Planning
   * [Meeting protocols](https://github.com/D7039E-E7032E/Project-Report/wiki/Meeting-protocols)
 * Github workflow
-  * [Issues]()
+  * [Issues](https://github.com/D7039E-E7032E/Project-Report/wiki/Issues)
   * [Pull requests](https://github.com/D7039E-E7032E/Project-Report/wiki/Pull-requests-and-how-they-are-reviewed-and-approved)
