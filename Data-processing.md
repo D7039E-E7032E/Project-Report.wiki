@@ -1,3 +1,6 @@
 Wiki page for data processing development. Document here continuously during the duration of the course
 
-Potential fallacy 
+Potential problems
+
+Bad measurements in either the sensors or motion reading (encoder) leading to faulty mapping representations. 
+ 
