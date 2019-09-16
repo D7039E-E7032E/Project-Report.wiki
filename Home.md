@@ -24,9 +24,11 @@ Welcome to the project wiki of the robot group!
 
 # Github workflow
 
-[Issues]()
+[Issues](https://github.com/D7039E-E7032E/Project-Report/wiki/Issues)
 
 [Pull Requests](https://github.com/D7039E-E7032E/Project-Report/wiki/Pull-requests-and-how-they-are-reviewed-and-approved)
+
+[Reviewing](https://github.com/D7039E-E7032E/Project-Report/wiki/Reviewing)
 
 
 # Project Planning
