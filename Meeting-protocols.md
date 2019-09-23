@@ -4,6 +4,6 @@
 
 [Meeting on 19-09-12](https://github.com/D7039E-E7032E/Project-Report/wiki/19-09-12)
 
-[Meeting on 19-09-12](https://github.com/D7039E-E7032E/Project-Report/wiki/19-09-16)
+[Meeting on 19-09-16](https://github.com/D7039E-E7032E/Project-Report/wiki/19-09-16)
 
-[Meeting on 19-09-12](https://github.com/D7039E-E7032E/Project-Report/wiki/19-09-23)
+[Meeting on 19-09-23](https://github.com/D7039E-E7032E/Project-Report/wiki/19-09-23)
