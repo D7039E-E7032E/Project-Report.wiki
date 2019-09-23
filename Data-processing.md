@@ -4,6 +4,8 @@ Bad measurements in either the sensors or motion reading (encoder) leading to fa
  
 Bad tuning of the slam algorithm/(overall the cartographer algorithm) leading to not detecting walls etc when it should.
 
+# Intro 
+
 [Implementation Cartographer](https://github.com/D7039E-E7032E/Project-Report/wiki/Cartographer)
 
 
