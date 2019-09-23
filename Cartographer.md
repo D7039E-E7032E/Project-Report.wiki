@@ -6,6 +6,7 @@
 **We highly suggest **
 * Ubuntu 18.04 as operating system. **NOT in Virutal Enviroment**
 * ROS Melodic full desktop version
+
 We followed [installation](http://wiki.ros.org/melodic/Installation/Ubuntu) guide to setup ROS.
 
 
