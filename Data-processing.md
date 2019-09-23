@@ -9,7 +9,5 @@ Bad tuning of the slam algorithm/(overall the cartographer algorithm) leading to
 # This is a test
 
 hello world
-$$
-e = mc^2
-$$
+ $y = x^2 \hbox{ when $x > 2$}$
 
