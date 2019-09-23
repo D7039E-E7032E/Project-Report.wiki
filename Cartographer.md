@@ -1,4 +1,4 @@
-# About
+# Intro
 
 [Cartographer](https://google-cartographer-ros.readthedocs.io/en/latest/algo_walkthrough.html) is an algorithm/system used to get an representation of the local environment given useful sensor data. For localization and mapping of the local environment, [SLAM](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping) is main part. 
 
