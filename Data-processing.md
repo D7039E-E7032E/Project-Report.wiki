@@ -6,7 +6,7 @@ Bad tuning of the slam algorithm/(overall the cartographer algorithm) leading to
 
 # Intro 
 
-[Implementation Cartographer](https://github.com/D7039E-E7032E/Project-Report/wiki/Cartographer)
+[Cartographer](https://github.com/D7039E-E7032E/Project-Report/wiki/Cartographer)
 
 
 
