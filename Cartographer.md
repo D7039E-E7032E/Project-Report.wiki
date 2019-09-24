@@ -8,6 +8,7 @@ Cartographer contains two SLAMs, one local SLAM and one global SLAM. The local S
 **We highly suggest**
 
 * Ubuntu 18.04 as operating system. **NOT in Virutal Enviroment**
+* Preferably hardware greater than the essential [requirements](https://www.pcgamebenchmark.com/ros-system-requirements)
 * ROS Melodic full desktop version
 
 We followed [installation](http://wiki.ros.org/melodic/Installation/Ubuntu) guide to setup ROS.
