@@ -6,3 +6,89 @@ Wiki page for computer vision development. Document here continuously during the
 * Not enough memory on the Raspberry Pi.
 * Not calculating vectors fast enough.
 * Package loss.
+
+## ROS on raspberryPI
+
+### Install ROS
+Begin with installing ROS on your platform, raspberryPI in this case. The melodic version will be used in this project.
+
+Setup your computer to accept software from packages.ros.org. 
+`$ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
+
+Setup key and keyserver.
+
+`$ sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654`
+
+First, make sure your Debian package index is up-to-date:
+ 
+`$ sudo apt update`
+
+Install the desktop version of ROS since we don't need the additional packages this version will suffice.
+
+`$ sudo apt install ros-melodic-desktop`
+
+To find available packages, use: 
+
+`$ apt search ros-melodic`
+
+Before you can use ROS, you will need to initialize rosdep. rosdep enables you to easily install system dependencies for source you want to compile and is required to run some core components in ROS. 
+
+`$ sudo rosdep init`
+
+`$ rosdep update`
+
+It's convenient if the ROS environment variables are automatically added to your bash session every time a new shell is launched: 
+
+`$ echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`
+
+`$ source ~/.bashrc`
+
+To install the 'rosinstall' tool and other dependencies for building ROS packages, run: 
+
+`$ sudo apt install python-rosinstall python-rosinstall-generator python-wstool build-essential`
+
+### Setup ROS workspace
+Now that we've installed ROS we need to setup our workspace. This is important because the packages need to be saved in specific locations for us to be able to use them properly. 
+
+Firstly we can check our environment variables to verify the installation was successful.
+
+`$ printenv | grep ROS`
+
+If you just installed ROS from apt on Ubuntu then you will have setup.*sh files in '/opt/ros/<distro>/', and you could source them like so: 
+
+`$ source /opt/ros/melodic/setup.bash`
+
+Lets create the catkin workspace.
+
+`$ mkdir -p ~/catkin_ws/src`
+
+`$ cd ~/catkin_ws/`
+
+`$ catkin_make`
+
+source your new setup.*sh file:
+
+`$ source devel/setup.bash`
+
+### Install drivers for LIDAR
+install drivers for ros melodic
+
+`$ sudo apt-get install ros-melodic-hls-lfcd-lds-driver`
+
+Set permission for LDS-01
+
+`$ sudo chmod a+rw /dev/ttyUSB0`
+
+Download the driver for LDS-01 from github
+
+`$ git clone https://github.com/ROBOTIS-GIT/hls_lfcd_lds_driver.git`
+
+Build and make
+
+`$ cd hls_lfcd_lds_driver/applications/lds_driver/`
+
+`$ make`
+
+Run script to generate raw data from LIDAR
+
+`$ ./lds_driver`
