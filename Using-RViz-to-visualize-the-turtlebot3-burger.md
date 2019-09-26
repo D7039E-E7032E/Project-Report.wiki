@@ -9,4 +9,4 @@ It was decided that gaining a good understanding for the tools that were used we
 # Carrying out the work
 In order to gain a good base of knowledge to develop from it was decided that the basic tutorial for using RViz together with ROS should be read through thoroughly and properly understood. This was done by using the resources that ROS.org [provided](http://wiki.ros.org/rviz/Tutorials/Markers%3A%20Basic%20Shapes) on the topic.
 
-It turned out that understanding how ROS worked was critical to understanding how RViz worked so time had to be spent on understanding ROS.
+It turned out that understanding how ROS worked was critical to understanding how RViz worked so time had to be spent on understanding ROS. [This](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) resource proved to be very useful.
