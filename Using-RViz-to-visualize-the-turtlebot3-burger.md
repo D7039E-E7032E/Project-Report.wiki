@@ -15,4 +15,4 @@ By following the [tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfi
 
 Making ROS packages with catkin is crucial to working with ROS. A good start for understanding the structure, the process of working and building packages was found [here](http://wiki.ros.org/ROS/Tutorials/CreatingPackage).
 
-ROS topics and nodes were expanded upon. This would be beneficial knowledge to possess as RViz and ROS communicate by messages sent through topics. 
+ROS [topics](http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics) and [nodes](http://wiki.ros.org/ROS/Tutorials/UnderstandingNodes) were expanded upon. This would be beneficial knowledge to possess as RViz and ROS communicate by messages sent through topics. It was found out that when publishing topics it is not XML but YAML that is the language which syntax should be followed on the command line.
