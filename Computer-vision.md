@@ -70,7 +70,7 @@ source your new setup.*sh file:
 
 `$ source devel/setup.bash`
 
-### Install drivers for LIDAR
+### Install drivers for LIDAR and visualizing the output
 install drivers for ros melodic
 
 `$ sudo apt-get install ros-melodic-hls-lfcd-lds-driver`
@@ -92,3 +92,14 @@ Build and make
 Run script to generate raw data from LIDAR
 
 `$ ./lds_driver`
+
+For local visualization of the continuous raw data
+
+`$ export ROS_MASTER_URI=http://127.0.0.1:11311`
+
+`$ export ROS_HOSTNAME=localhost`
+
+Launching the visualization software
+
+`$ roslaunch hls_lfcd_lds_driver view_hlds_laser.launch`
+
