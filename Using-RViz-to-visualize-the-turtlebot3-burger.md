@@ -20,3 +20,5 @@ ROS [topics](http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics) and [nodes](
 Some tools to visualize topics were discovered in the same tutorial. These were thought to be useful for a large range of statistical telemetry purposes such as measuring packet output and input for wireless communication.
 
 By using services it was discovered that parameters for ROS nodes can be altered within parameter bounds while running. This was thought to be a possible solution to the problem of adding a way point for the tb3 robot to navigate towards.
+
+Launch files were briefly read about along with loggers inside of ROS. These were thought to be useful when debugging the tb3 robot as using a launch file would execute a lot of actions that would normally be less than trivial in a terminal command line.
