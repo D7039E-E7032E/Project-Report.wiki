@@ -13,4 +13,4 @@ It turned out that understanding how ROS worked was critical to understanding ho
 
 By following the [tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) found on ROS.org the basic concepts of ROS were grasped.
 
-Making ROS packages with catkin is crucial to working with ROS. A good start for understanding the structure and the process of working with packages was found [here](http://wiki.ros.org/ROS/Tutorials/CreatingPackage).
+Making ROS packages with catkin is crucial to working with ROS. A good start for understanding the structure, the process of working and building packages was found [here](http://wiki.ros.org/ROS/Tutorials/CreatingPackage).
