@@ -1,0 +1,11 @@
+# Introducing the problem
+To visualize the tb3 a previously made file was used. This file however, did not contain all the components that will be integrated on the physical robot. A depth of field camera was missing from the simulated model. This had to be added to the SDF file that was already in use. This was possible by simply adding some extra lines of XML code to the SDF file.
+
+# Choosing the method
+In order to do this there was some research needed. ROS communicates with RViz by sending so called topics, that RViz then has to subscribe to, to recieve. A decision had to be made at this point. Should the camera be added in blind faith that all underlying mechanics were functioning the way that was hoped or should the camera be added only after gaining proper knowledge of the whole system?
+
+It was decided that gaining a good understanding for the tools that were used were more important than rushing to the result of having a camera integrated virtually on the tb3 robot. There was still room for research in the time plan.
+
+# Carrying out the work
+In order to gain a good base of knowledge to develop from it was decided that the basic tutorial for using RViz together with ROS should be read through thoroughly and properly understood. This was done by using the resources that ROS.org [provided](http://wiki.ros.org/rviz/Tutorials/Markers%3A%20Basic%20Shapes) on the topic.
+
