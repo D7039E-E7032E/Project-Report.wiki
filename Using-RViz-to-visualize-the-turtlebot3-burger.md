@@ -9,4 +9,8 @@ It was decided that gaining a good understanding for the tools that were used we
 # Carrying out the work
 In order to gain a good base of knowledge to develop from it was decided that the basic tutorial for using RViz together with ROS should be read through thoroughly and properly understood. This was done by using the resources that ROS.org [provided](http://wiki.ros.org/rviz/Tutorials/Markers%3A%20Basic%20Shapes) on the topic.
 
-It turned out that understanding how ROS worked was critical to understanding how RViz worked so time had to be spent on understanding ROS. [This](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) resource proved to be very useful.
+It turned out that understanding how ROS worked was critical to understanding how RViz worked so time had to be spent on understanding ROS.
+
+By following the [tutorial](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) found on ROS.org the basic concepts of ROS were grasped.
+
+Making ROS packages with catkin is crucial to working with ROS. A good start for understanding the structure and the process of working with packages was found [here](http://wiki.ros.org/ROS/Tutorials/CreatingPackage).
