@@ -30,4 +30,4 @@ To understand RViz one needed to understand the [TF2](http://wiki.ros.org/tf2) p
 
 ([SDF](http://sdformat.org/spec) is another file format that was used when simulating robots but was only used within Gazebo. Learning about this was redundant at this point in time but would be investigated in the future.)
 
-TF2 is good for listening for 3D transforms or 
+TF2 is useful for listening for or brodcasting 3D transforms. To understand TF2 better the [tutorial](http://wiki.ros.org/tf2/Tutorials/Introduction%20to%20tf2) had to be read and tried out.
