@@ -26,3 +26,8 @@ Launch files were briefly read about along with loggers inside of ROS. These wer
 The point was now reached that reading about topics only involving ROS was not crucial. It was time to start looking at the RViz software and how it handled ROS communication.
 
 # RViz and ROS
+To understand RViz one needed to understand the [TF2](http://wiki.ros.org/tf2) package and the file format [URDF](http://wiki.ros.org/urdf) that is used in RViz.
+
+([SDF](http://sdformat.org/spec) is another file format that was used when simulating robots but was only used within Gazebo. Learning about this was redundant at this point in time but would be investigated in the future.)
+
+TF2 is good for listening for 3D transforms or 
