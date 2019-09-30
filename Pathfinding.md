@@ -1,5 +1,8 @@
 Wiki page for pathfinding development. Document here continuously during the duration of the course
 
+# Creating an environment for simulating and testing the robot with RViz and Gazebo
+Link to first draft [here](https://github.com/D7039E-E7032E/Project-Report/wiki/Using-RViz-to-visualize-the-turtlebot3-burger)
+
 ## Unexpected changes and errors 
 * partial and full motor failure 
 * unreliable input
