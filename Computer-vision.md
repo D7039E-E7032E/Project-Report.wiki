@@ -103,7 +103,7 @@ Launching the visualization software
 
 `$ roslaunch hls_lfcd_lds_driver view_hlds_laser.launch`
 
-## ROS on RaspberryPI
+## Cartographer on RaspberryPI
 
 ### Install packages
 
