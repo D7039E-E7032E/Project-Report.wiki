@@ -103,3 +103,20 @@ Launching the visualization software
 
 `$ roslaunch hls_lfcd_lds_driver view_hlds_laser.launch`
 
+## ROS on RaspberryPI
+
+### Install packages
+
+Too install Cartographer on raspberry pi, run:
+
+`$ sudo apt-get install ros-melodic-cartographer`
+
+Then for installing rviz for visualization, run:
+
+`$ ros-kinetic-cartographer-rviz`
+
+Then for installing additional useful packages, run:
+
+`$ ros-melodic-cartographer-ros`
+
+`$ ros-melodic-cartographer-ros-msgs`
