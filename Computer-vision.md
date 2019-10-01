@@ -113,10 +113,10 @@ Too install Cartographer on raspberry pi, run:
 
 Then for installing rviz for visualization, run:
 
-`$ sudo apt-get ros-melodic-cartographer-rviz`
+`$ sudo apt-get install ros-melodic-cartographer-rviz`
 
 Then for installing additional useful packages, run:
 
-`$ sudo apt-get ros-melodic-cartographer-ros`
+`$ sudo apt-get install ros-melodic-cartographer-ros`
 
-`$ sudo apt-get ros-melodic-cartographer-ros-msgs`
+`$ sudo apt-get install ros-melodic-cartographer-ros-msgs`
