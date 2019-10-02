@@ -11,7 +11,7 @@ Cartographer contains two SLAMs, one local SLAM and one global SLAM. The local S
 * Preferably hardware greater than the essential [requirements](https://www.pcgamebenchmark.com/ros-system-requirements)
 * ROS Melodic full desktop version
 
-We followed [installation](http://wiki.ros.org/melodic/Installation/Ubuntu) guide to setup ROS.
+Recommend to follow this guide [Build and installation](https://google-cartographer-ros.readthedocs.io/en/latest/compilation.html) to get started.
 
 
 # Tuning
