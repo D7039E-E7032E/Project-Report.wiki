@@ -33,3 +33,9 @@ To understand RViz one needed to understand the [TF2](http://wiki.ros.org/tf2) p
 TF2 is useful for listening for or brodcasting 3D transforms. To understand TF2 better the [tutorial](http://wiki.ros.org/tf2/Tutorials/Introduction%20to%20tf2) had to be read and tried out.
 
 From reading the tutorials it was discovered that it might be a good idea to think of the camera as its own frame as this would allow the team to integrate the camera on different positions on the tb3 robot almost trivially.
+
+# Adding a camera
+Adding a camera was done by copying the original URDF file for the tb3 and add in XML code for a camera. Then a launch file had to be written to tell Gazebo to make use of this new URDF file. This was done by copying the `turtlebot3_world.launch` file and changing the URDF used in the launch file to the new URDF file that was created.
+Things that had to change were:
+* Spawn position
+* URDF used
