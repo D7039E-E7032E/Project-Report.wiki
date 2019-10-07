@@ -1,6 +1,6 @@
 Welcome to the project wiki of the robot group!
 
-# [The group]
+# The group
 [Scott Fredriksson](https://github.com/D7039E-E7032E/Project-Report/wiki/Scott-Fredriksson)
 
 [Carl Frisenstam](https://github.com/D7039E-E7032E/Project-Report/wiki/Carl-Frisenstam)
