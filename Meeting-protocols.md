@@ -13,3 +13,5 @@
 [Meeting on 19-09-30](https://github.com/D7039E-E7032E/Project-Report/wiki/19-09-30)
 
 [Meeting on 19-10-03](https://github.com/D7039E-E7032E/Project-Report/wiki/19-10-03)
+
+[Meeting on 19-10-07](https://github.com/D7039E-E7032E/Project-Report/wiki/19-10-07)
