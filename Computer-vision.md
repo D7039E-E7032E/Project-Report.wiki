@@ -120,3 +120,55 @@ Then for installing additional useful packages, run:
 `$ sudo apt-get install ros-melodic-cartographer-ros`
 
 `$ sudo apt-get install ros-melodic-cartographer-ros-msgs`
+
+### Build and Install Cartographer ROS
+
+Using Ninja for faster builds:
+
+`$ sudo apt-get install -y python-wstool python-rosdep ninja-build`
+
+If there is no catkin workspace on the device:
+
+`$ wstool init src`
+
+`$ cd catkin_ws`
+
+Then simply do:
+
+`$ wstool init src`
+
+`$ wstool merge -t src https://raw.githubusercontent.com/googlecartographer/cartographer_ros/master/cartographer_ros.rosinstall`
+
+`$ wstool update -t src`
+
+Install Cartographer dependencies, if it is already installed an error will occur. This can be ignored.
+
+`$ src/cartographer/scripts/install_proto3.sh`
+
+`$ sudo rosdep init`
+
+`$ rosdep update`
+
+`$ rosdep install --from-paths src --ignore-src --rosdistro=melodic -y -r`
+
+Build and install:
+
+`$ catkin_make_isolated --install --use-ninja`
+
+### Build and Install Cartographer ROS for Turtlebot
+
+Be in your catkin workspace while executing these commands:
+
+`$ wstool merge -t src https://raw.githubusercontent.com/googlecartographer/cartographer_turtlebot/master/cartographer_turtlebot.rosinstall`
+
+`$ wstool update -t src`
+
+`$ sudo rosdep init`
+
+`$ rosdep update`
+
+`$ rosdep install --from-paths src --ignore-src --rosdistro=${ROS_DISTRO} -y -r`
+
+`$ catkin_make_isolated --install --use-ninja`
+
+`$ source install_isolated/setup.bash`
