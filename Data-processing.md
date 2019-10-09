@@ -14,6 +14,8 @@ Bad tuning of the slam algorithm/(overall the cartographer algorithm) leading to
 
 
 ## Useful Links for the future
-[Point Cloud Libraries](https://github.com/PointCloudLibrary/pcl)
+[Point Cloud Libraries Website](http://pointclouds.org/)
+
+[Point Cloud Libraries GitHub](https://github.com/PointCloudLibrary/pcl)
 
 [.pcd file format](http://pointclouds.org/documentation/tutorials/pcd_file_format.php)
