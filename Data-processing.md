@@ -12,4 +12,8 @@ Bad tuning of the slam algorithm/(overall the cartographer algorithm) leading to
 
 [Exploiting the generated map](https://github.com/D7039E-E7032E/Project-Report/wiki/Exploiting-the-generated-map-by-Cartographer)
 
+
+## Useful Links for the future
+[Point Cloud Libraries](https://github.com/PointCloudLibrary/pcl)
+
 [.pcd file format](http://pointclouds.org/documentation/tutorials/pcd_file_format.php)
