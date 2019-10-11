@@ -7,6 +7,8 @@ Link to first draft [here](https://github.com/D7039E-E7032E/Project-Report/wiki/
 * partial and full motor failure 
 * unreliable input
 
+
+##Parts
 [Path following control](https://github.com/D7039E-E7032E/Project-Report/wiki/Path-following-control)
 
 [Control Structure](https://github.com/D7039E-E7032E/Project-Report/wiki/Control-Structure)
