@@ -7,7 +7,10 @@ A pre-requisite for using the navigation stack is that the robot is running ROS,
 The diagram above taken from [ros.org](http://wiki.ros.org/navigation/Tutorials/RobotSetup) shows an overview of how the navigation stack must be configured. The blue components are those that must be implemented by the pathfinding group.
 
 # Transform Configuration
+At an abstract level, a transform tree defines the offsets in terms of translation and rotation between different coordinate frames. For the TB3 the LIDAR and the moving base center point are offset. To navigate properly an offset must be defined for the LIDAR and the moving base coordinate frames.
 
+By using tf transform trees it is possible to manage the transformation between coordinate frames. To define and store the relationship between the LIDAR and the moving base, they have to be added to a transform tree. On a conceptual level, each node in the transform tree corresponds to a coordinate frame and each edge corresponds to the transformation that needs to be applied to move from the current node to its child.
 
+After setting up a transform tree it is as simple as making a call to the tf library to convert the LIDAR scan to be relative to the moving base instead of the LIDAR scanner.
 
 
