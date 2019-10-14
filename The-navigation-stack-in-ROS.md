@@ -6,7 +6,7 @@ A pre-requisite for using the navigation stack is that the robot is running ROS,
 ![Navigation Stack Setup (Source: ros.org)](http://wiki.ros.org/navigation/Tutorials/RobotSetup?action=AttachFile&do=get&target=overview_tf_small.png)
 The diagram above taken from [ros.org](http://wiki.ros.org/navigation/Tutorials/RobotSetup) shows an overview of how the navigation stack must be configured. The blue components are those that must be implemented by the pathfinding group.
 
-# Transform Configuration with `tf`
+## Transform Configuration with `tf`
 At an abstract level, a transform tree defines the offsets in terms of translation and rotation between different coordinate frames. For the TB3 the LIDAR and the moving base center point are offset. To navigate properly an offset must be defined for the LIDAR and the moving base coordinate frames.
 
 By using tf transform trees it is possible to manage the transformation between coordinate frames. To define and store the relationship between the LIDAR and the moving base, they have to be added to a transform tree. On a conceptual level, each node in the transform tree corresponds to a coordinate frame and each edge corresponds to the transformation that needs to be applied to move from the current node to its child.
@@ -15,15 +15,26 @@ After setting up a transform tree it is as simple as making a call to the tf lib
 
 A brief tutorial of how to set up a broadcaster/listener program was found [here](http://wiki.ros.org/navigation/Tutorials/RobotSetup/TF).
 
-# `tf` with URDF
-## Introduction
+## `tf` with URDF
+### Introduction
 While the TB3 is quite simple in its design it is still a lot of work to publish all these frames to the `tf` library. The robot state publisher tool is a tool that can solve this problem.
 The robot state publisher is a tool for broadcasting the state of the robot to the `tf` transform library. It can be used as a standalone ROS node or as a library.
 As recommended by the documentation, the aim was decided to be to use the robot state publisher as a ROS node.
 This required a URDF loaded onto the parameter server and a source that publishes the joint positions as a `sensor_msgs/JointState` topic. A very brief tutorial on how to use the robot state publisher tool as a node can be found [here](http://wiki.ros.org/robot_state_publisher/Tutorials/Using%20the%20robot%20state%20publisher%20on%20your%20own%20robot).
 
-## Create URDF
+### Create URDF
 The URDF that was the same as created earlier for [simulating the TB3 in Gazebo](https://github.com/D7039E-E7032E/Project-Report/wiki/Using-RViz-to-visualize-the-turtlebot3-burger. 
 
-## Publishing the State
+### Publishing the State
 A method for specifying what state the robot in was necessary for the robot state publisher to correctly update the transform of the initial robot state. The dynamics of the robot would be defined in a state publisher file. The file would contain the joints that were updated, the transforms, the publishing of these and the clamping of the related variables.
+
+## Sensor Information
+The navigation stack used information from sensors to avoid obstacles in the world. It assumed there were some form of laser scan or point cloud being published by the robot. In the case of the TB3, this was the LIDAR and further on, a depth camera. This task was solved by the Computer Vision team. Their work can be found [here](https://github.com/D7039E-E7032E/Project-Report/wiki/Computer-vision).
+
+## Odometry Information
+The navigation stack required that odometry information was published by using `tf` and sending odometry messages that contain velocity information. There was a [tutorial](http://wiki.ros.org/navigation/Tutorials/RobotSetup/Odom) detailing the specifics around this task.
+
+The odometry message stored an estimate of the position and the velocity of a robot in free space. The pose in the message corresponded to the estimated position of the robot in the odometric frame along with optional statistical information about the certainty of the pose estimate. The message contains twist information and is corresponded in the velocity of the robot in the child frame. Normally this is the mobile base.
+
+`tf` also needed to know the odometry information in order to correctly manage the relationships between frames. So a publishment of this information was also neseccary.
+
