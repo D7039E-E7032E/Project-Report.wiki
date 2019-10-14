@@ -19,7 +19,7 @@ A brief tutorial of how to set up a broadcaster/listener program was found [here
 While the TB3 is quite simple in its design it is still a lot of work to publish all these frames to the `tf` library. The robot state publisher tool is a tool that can solve this problem.
 The robot state publisher is a tool for broadcasting the state of the robot to the `tf` transform library. It can be used as a standalone ROS node or as a library.
 As recommended by the documentation, the aim was decided to be to use the robot state publisher as a ROS node.
-This required a URDF loaded onto the parameter server and a source that publishes the joint positions as a `sensor_msgs/JointState` topic. A very brief tutorial on how to do this can be found [here](http://wiki.ros.org/robot_state_publisher/Tutorials/Using%20the%20robot%20state%20publisher%20on%20your%20own%20robot).
+This required a URDF loaded onto the parameter server and a source that publishes the joint positions as a `sensor_msgs/JointState` topic. A very brief tutorial on how to use the robot state publisher tool as a node can be found [here](http://wiki.ros.org/robot_state_publisher/Tutorials/Using%20the%20robot%20state%20publisher%20on%20your%20own%20robot).
 
 #
 
