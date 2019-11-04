@@ -36,5 +36,31 @@ The navigation stack required that odometry information was published by using `
 
 The odometry message stored an estimate of the position and the velocity of a robot in free space. The pose in the message corresponded to the estimated position of the robot in the odometric frame along with optional statistical information about the certainty of the pose estimate. The message contains twist information and is corresponded to the velocity of the robot in the child frame. Normally this is the mobile base.
 
-`tf` also needed to know the odometry information in order to correctly manage the relationships between frames. So a publishment of this information was also necessary.
+`tf` also needed to know the odometry information to correctly manage the relationships between frames. So a publishment of this information was also necessary.
+
+## The Map Server
+The map server provided a map data for the navigation stack as a service. The format of the maps consisted of a **YAML file** that described the meta-data and name of the image file while the **image file** encoded the occupancy data.
+
+### Image format
+The image described the occupancy state of each cell of the world by colouring them according to a configuration. The standard configuration assumed whiter pixels were free, blacker pixels occupied and pixels in between were unknown.
+Image data was read via `SDL_Image` which supported most popular image formats. Not PNG, however.
+
+### YAML format
+The YAML format had six required fields:
+* image: Path to the image file containing the occupancy data
+* resolution: Resolution of the map, meters/pixel
+* origin: The 2D pose of the lower-left pixel in the map
+* occupied_thresh: Pixels with occupancy probability greater than the threshold were considered completely occupied.
+* free_thresh: Pixels with occupancy probability less than this threshold were considered completely free
+* negate: Wether the white/black free/occupied semantics should be reversed (Note: `negate = False` would mean that black `(0)` had the highest value `(1.0)` and white `(255)`, the lowest value `(0.0)`.).
+
+It also had one optional parameter:
+* mode: Could have one of three values: trinary, scale or raw. Trinary was the default. This would change the value interpretation depending on the mode chosen.
+
+The three modes differed in the way they interpreted occupancy.
+1. Trinary divided the output into three categories; occupied, free and unknown. 
+2. Scale tweaked the trinary method to allow for more output values than trinary. It instead outputted a full gradient of values ranging from [0, 100].
+3. Raw mode outputted `x` for each pixel, so output values were [0, 255].
+
+##
 
