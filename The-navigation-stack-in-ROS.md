@@ -23,7 +23,7 @@ As recommended by the documentation, the aim was decided to be to use the robot 
 This required a URDF loaded onto the parameter server and a source that publishes the joint positions as a `sensor_msgs/JointState` topic. A very brief tutorial on how to use the robot state publisher tool as a node can be found [here](http://wiki.ros.org/robot_state_publisher/Tutorials/Using%20the%20robot%20state%20publisher%20on%20your%20own%20robot).
 
 ### Create URDF
-The URDF that was the same as created earlier for [simulating the TB3 in Gazebo](https://github.com/D7039E-E7032E/Project-Report/wiki/Using-RViz-to-visualize-the-turtlebot3-burger. 
+The URDF that was the same as created earlier for [simulating the TB3 in Gazebo](https://github.com/D7039E-E7032E/Project-Report/wiki/Using-RViz-to-visualize-the-turtlebot3-burger). 
 
 ### Publishing the State
 A method for specifying what state the robot in was necessary for the robot state publisher to correctly update the transform of the initial robot state. The dynamics of the robot would be defined in a state publisher file. The file would contain the joints that were updated, the transforms, the publishing of these and the clamping of the related variables.
@@ -34,7 +34,7 @@ The navigation stack used information from sensors to avoid obstacles in the wor
 ## Odometry Information
 The navigation stack required that odometry information was published by using `tf` and sending odometry messages that contain velocity information. There was a [tutorial](http://wiki.ros.org/navigation/Tutorials/RobotSetup/Odom) detailing the specifics around this task.
 
-The odometry message stored an estimate of the position and the velocity of a robot in free space. The pose in the message corresponded to the estimated position of the robot in the odometric frame along with optional statistical information about the certainty of the pose estimate. The message contains twist information and is corresponded in the velocity of the robot in the child frame. Normally this is the mobile base.
+The odometry message stored an estimate of the position and the velocity of a robot in free space. The pose in the message corresponded to the estimated position of the robot in the odometric frame along with optional statistical information about the certainty of the pose estimate. The message contains twist information and is corresponded to the velocity of the robot in the child frame. Normally this is the mobile base.
 
-`tf` also needed to know the odometry information in order to correctly manage the relationships between frames. So a publishment of this information was also neseccary.
+`tf` also needed to know the odometry information in order to correctly manage the relationships between frames. So a publishment of this information was also necessary.
 
