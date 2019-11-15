@@ -1,7 +1,7 @@
 For installing PCL follow [this link](http://www.pointclouds.org/documentation/tutorials/compiling_pcl_posix.php)
 Use version [1.8.1](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.8.1)
 
-# Dependencies
+### Dependencies
 [Boost version 1.67](https://www.boost.org/users/history/version_1_67_0.html).
 
 **IMPORTANT** Change the same files as in [this](https://github.com/PointCloudLibrary/pcl/pull/2338) github merge in the PCL folder to fix issue with Boost 1.67
