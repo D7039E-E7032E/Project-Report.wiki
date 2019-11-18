@@ -18,7 +18,11 @@ Then enter the created directory and run `./bootstrap.sh` and then `sudo ./b2 in
 
 ### How to install the dependencies (except Boost and cmake)
 `tar xvzf [archive]`
+
 `cd [source dir] && mkdir build && cd build`
+
 `cmake ..`
+
 `make -j2`
+
 `sudo make -j2 install`
