@@ -10,17 +10,17 @@ when following the guide to building and installing when asked to run `cmake ..`
 
 [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/)
 
-[Boost version 1.67](https://www.boost.org/users/history/version_1_67_0.html).
-Install boost by downloading and unzip version 1.67
-Then enter the created directory and run `./bootstrap.sh` and then `sudo ./b2 install`
-
-[VTK 7.1.1](https://vtk.org/download/)
-
 [Eigen 3.3.4](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 
 [FLANN 1.9.1](https://github.com/mariusmuja/flann)
 
-### How to install the dependencies (except Boost and cmake)
+[VTK 7.1.1](https://vtk.org/download/)
+
+[Boost version 1.67](https://www.boost.org/users/history/version_1_67_0.html).
+Install boost by downloading and unzip version 1.67
+Then enter the created directory and run `./bootstrap.sh` and then `sudo ./b2 install`
+
+### How to install the dependencies (except Boost, cmake and pkg-config)
 `tar xvzf [archive]`
 
 `cd [source dir] && mkdir build && cd build`
