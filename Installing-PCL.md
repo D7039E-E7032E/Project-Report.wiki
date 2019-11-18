@@ -2,6 +2,8 @@ For installing PCL follow [this link](http://www.pointclouds.org/documentation/t
 Use version [1.8.1](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.8.1)
 
 **IMPORTANT** Change the same files as in [this](https://github.com/PointCloudLibrary/pcl/pull/2338) github merge in the PCL folder to fix issue with Boost 1.67
+
+when following the guide to building and installing when asked to run `cmake ..` run instead `cmake .. -DFLANN_USE_STATIC=ON`
 ## Dependencies
 
 [cmake 3.10](https://cmake.org/cmake/help/latest/release/3.10.html)
