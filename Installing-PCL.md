@@ -6,6 +6,8 @@ Use version [1.8.1](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.
 
 [cmake 3.10](https://cmake.org/cmake/help/latest/release/3.10.html)
 
+[pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/)
+
 [Boost version 1.67](https://www.boost.org/users/history/version_1_67_0.html).
 Install boost by downloading and unzip version 1.67
 Then enter the created directory and run `./bootstrap.sh` and then `sudo ./b2 install`
