@@ -12,3 +12,6 @@ First, Cartographer ROS had to be installed to the PC. This was done by simply f
 ## Setup
 A new launch file had to be created to make use of the online node of Cartographer ROS. A new LUA script also had to be created to define the configurations of the TB3 robot platform.
 When using Cartographer ROS it was recommended to make use of the build tool [ninja](https://ninja-build.org/).
+
+## Implementation
+The first problem that was discovered for the implementation was that the online node of Cartographer ROS must be service called by another process in order for Cartographer ROS to deliver a map to exploit. An idea was to use a custom built node for doing this by using the `actionlib` package for ROS.
