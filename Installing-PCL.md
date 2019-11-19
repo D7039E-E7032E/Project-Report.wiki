@@ -10,6 +10,8 @@ when following the guide to building and installing when asked to run `cmake ..`
 
 [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/)
 
+[PCAP 1.8.1](https://ubuntu.pkgs.org/18.04/ubuntu-main-amd64/libpcap-dev_1.8.1-6ubuntu1_amd64.deb.html)
+
 [Eigen 3.3.4](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 
 [FLANN 1.9.1](https://github.com/mariusmuja/flann)
@@ -20,7 +22,7 @@ when following the guide to building and installing when asked to run `cmake ..`
 Install boost by downloading and unzip version 1.67
 Then enter the created directory and run `./bootstrap.sh` and then `sudo ./b2 install`
 
-### How to install the dependencies (except Boost, cmake and pkg-config)
+### How to install the dependencies (except Boost, cmake, pcap and pkg-config)
 `tar xvzf [archive]`
 
 `cd [source dir] && mkdir build && cd build`
