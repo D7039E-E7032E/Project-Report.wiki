@@ -5,3 +5,6 @@ Another problem was that there was a risk of `move_base` not working with dynami
 # The Node of Cartographer ROS
 The `cartographer_node` is the node used for online and real-time SLAM.
 ![RQT graph of the Cartographer ROS node](https://google-cartographer-ros.readthedocs.io/en/latest/_images/nodes_graph_demo_2d.jpg)
+
+## Installation
+First, Cartographer ROS had to be installed to the PC. This was done by simply following the tutorial on [Googles wiki](https://google-cartographer-ros.readthedocs.io/en/latest/compilation.html).
