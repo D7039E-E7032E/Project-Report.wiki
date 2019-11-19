@@ -1,0 +1,7 @@
+# Introduction
+Navigating on a known map was quite simple to implement. Navigating on a map that was defined in real-time by using an online node of Cartographer ROS was however more complicated. There was a problem with the hardware over-heating due to the computational intensity of Cartographer ROS.
+Another problem was that there was a risk of `move_base` not working with dynamically defined maps.
+
+# The Node of Cartographer ROS
+The `cartographer_node` is the node used for online and real-time SLAM.
+![RQT graph of the Cartographer ROS node](https://google-cartographer-ros.readthedocs.io/en/latest/_images/nodes_graph_demo_2d.jpg)
