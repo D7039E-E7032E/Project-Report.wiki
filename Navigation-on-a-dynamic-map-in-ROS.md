@@ -8,3 +8,7 @@ The `cartographer_node` is the node used for online and real-time SLAM.
 
 ## Installation
 First, Cartographer ROS had to be installed to the PC. This was done by simply following the tutorial on [Googles wiki](https://google-cartographer-ros.readthedocs.io/en/latest/compilation.html).
+
+## Setup
+A new launch file had to be created to make use of the online node of Cartographer ROS. A new LUA script also had to be created to define the configurations of the TB3 robot platform.
+When using Cartographer ROS it was recommended to make use of the build tool [ninja](https://ninja-build.org/).
