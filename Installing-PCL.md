@@ -1,9 +1,6 @@
 For installing PCL follow [this link](http://www.pointclouds.org/documentation/tutorials/compiling_pcl_posix.php)
-Use version [1.8.1](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.8.1)
+Use version [1.9.1](https://github.com/PointCloudLibrary/pcl/releases/tag/pcl-1.9.1)
 
-**IMPORTANT** Change the same files as in [this](https://github.com/PointCloudLibrary/pcl/pull/2338) github merge in the PCL folder to fix issue with Boost 1.67
-
-when following the guide to building and installing when asked to run `cmake ..` run instead `cmake .. -DFLANN_USE_STATIC=ON`
 ## Dependencies
 
 [cmake 3.10](https://cmake.org/cmake/help/latest/release/3.10.html)
@@ -22,8 +19,11 @@ when following the guide to building and installing when asked to run `cmake ..`
 Install boost by downloading and unzip version 1.67
 Then enter the created directory and run `./bootstrap.sh` and then `sudo ./b2 install`
 
+### Installing CMake, PCAP and pkg-config
+`sudo apt-get install cmake libpcap-dev pkg-config`
+
 ### How to install the dependencies (except Boost, cmake, pcap and pkg-config)
-`tar xvzf [archive]`
+`tar xzf [archive]`
 
 `cd [source dir] && mkdir build && cd build`
 
