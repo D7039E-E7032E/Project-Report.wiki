@@ -14,8 +14,15 @@ A new launch file had to be created to make use of the online node of Cartograph
 When using Cartographer ROS it was recommended to make use of the build tool [ninja](https://ninja-build.org/).
 
 ## Implementation
+
+### A setback
 The first problem that was discovered for the implementation was that the online node of Cartographer ROS must be service called by another process for Cartographer ROS to deliver a map to exploit. An idea was to use a custom-built node for doing this by using the `actionlib` package for ROS.
 
 It was then discovered that Google who created Cartographer ROS was not using the algorithm on a robot but a human that was carrying around a lidar sensor. This meant that it was not built for the case where robots need the map to navigate with it. Since the cartographer algorithm was used on a local PC and not on the TB3 this caused some issues with the design of the system.
 
 The idea to solve this problem was to use the result of the cartographer algorithm for the global planning and then write a local planner and make it useable in the `move_base` package.
+
+### A turn of events
+It was then discovered that this might not be a problem. The global map is not available at runtime but the sub-maps are published to the `/map` topic. These sub-maps are supposed to function together with navigation.
+
+A complete package was created for this purpose.
