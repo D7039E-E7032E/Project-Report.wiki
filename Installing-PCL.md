@@ -22,7 +22,7 @@ Then enter the created directory and run `./bootstrap.sh` and then `sudo ./b2 in
 ### Installing CMake, PCAP and pkg-config
 `sudo apt-get install cmake libpcap-dev pkg-config`
 
-### How to install the dependencies (except Boost, cmake, pcap and pkg-config)
+### How to install the other dependencies
 `tar xzf [archive]`
 
 `cd [source dir] && mkdir build && cd build`
