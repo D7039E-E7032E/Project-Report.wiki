@@ -8,6 +8,8 @@ Bad tuning of the slam algorithm/(overall the cartographer algorithm) leading to
 
 [Cartographer](https://github.com/D7039E-E7032E/Project-Report/wiki/Cartographer)
 
+[Pbstream](https://github.com/D7039E-E7032E/Project-Report/wiki/.pbstream-file)
+
 [SLAM](https://github.com/D7039E-E7032E/Project-Report/wiki/Simultaneous-Localisation-And-Mapping)
 
 [Exploiting the generated map](https://github.com/D7039E-E7032E/Project-Report/wiki/Exploiting-the-generated-map-by-Cartographer)
