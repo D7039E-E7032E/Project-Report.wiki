@@ -13,3 +13,5 @@ Bad tuning of the slam algorithm/(overall the cartographer algorithm) leading to
 [SLAM](https://github.com/D7039E-E7032E/Project-Report/wiki/Simultaneous-Localisation-And-Mapping)
 
 [Exploiting the generated map](https://github.com/D7039E-E7032E/Project-Report/wiki/Exploiting-the-generated-map-by-Cartographer)
+
+[Hough Spectrum](https://github.com/D7039E-E7032E/Project-Report/wiki/Hough-Spectrum)
