@@ -2,7 +2,6 @@
 
 Hough Spectrum(HS) is basically a translation invariant function on the corresponding Hough Transform(HT). This means that this spectrum only affects on the rotation. Any translation done does not change the result. 
 
-\
 
 ### Use
 
