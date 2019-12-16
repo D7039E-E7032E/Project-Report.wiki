@@ -6,6 +6,9 @@ Link to first draft [here](https://github.com/D7039E-E7032E/Project-Report/wiki/
 ## Exploration of the navigation stack
 Link to first draft [here](https://github.com/D7039E-E7032E/Project-Report/wiki/The-navigation-stack-in-ROS).
 
+## Implementation of Cartographer ROS in move_base
+Link to first draft [here](https://github.com/D7039E-E7032E/Project-Report/wiki/Navigation-on-a-dynamic-map-in-ROS)
+
 ## Unexpected changes and errors 
 * partial and full motor failure 
 * unreliable input
