@@ -16,3 +16,5 @@ Link to first draft [here](https://github.com/D7039E-E7032E/Project-Report/wiki/
 [Path following control](https://github.com/D7039E-E7032E/Project-Report/wiki/Path-following-control)
 
 [Control Structure](https://github.com/D7039E-E7032E/Project-Report/wiki/Control-Structure)
+
+[Navigation on a dynamic map in ROS](https://github.com/D7039E-E7032E/Project-Report/wiki/Navigation-on-a-dynamic-map-in-ROS)
