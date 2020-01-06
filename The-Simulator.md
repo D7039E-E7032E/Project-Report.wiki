@@ -1,4 +1,3 @@
-# The simulator
 <p>
 The software Rviz [1] is a 3D visualizer created for the ROS framework. It was used to visualize published information from the robot and also used in a later stage to issue commands to the robot for navigation purposes. The software was chosen because of its tight integration with the ROS framework and ease of use.
 </p>
